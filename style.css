@@ -120,7 +120,7 @@ select:hover,
     /* 📍 Свойства flexbox для отступов между элементами в списках */
   display: flex;
   flex-direction: column;
-  row-gap: 16px;
+  gap: 16px;
 }
 
 .frameworks-list {
